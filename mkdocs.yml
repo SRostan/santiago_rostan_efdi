@@ -15,6 +15,7 @@ nav:
       - MT01: tecnicos/mt01.md
       - MT02: tecnicos/mt02.md
       - MT03: tecnicos/mt03.md
+      - MT04: tecnicos/mt04.md
       - FP01: tecnicos/fp01.md
   - Diseño:
       - MD01: diseno/md01.md
@@ -22,6 +23,7 @@ nav:
       - MI01: innovacion/mi01.md
   - Proyecto Integrador:
       - Ideas Iniciales: proyecto/proyecto.md
+  - Archivos de Interés: archivos/index.md
   - Referencias:
       - web: ref/web.md
 
